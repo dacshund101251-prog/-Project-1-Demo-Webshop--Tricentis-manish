@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="testsuit" verbose="1">
+
+    <groups>
+        <run>
+            <include name="regression"></include>
+        </run>
+    </groups>
+    <listeners>
+        <listener class-name="com.tricentis.demowebshop.customlisteners.CustomListeners"></listener>
+    </listeners>
+    <test name="Login Test">
+        <classes>
+            <class name="com.tricentis.demowebshop.testsuite.LoginPageTest"></class>
+            <class name="com.tricentis.demowebshop.testsuite.ComputerPageTest"></class>
+            <class name="com.tricentis.demowebshop.testsuite.RegisterPageTest"></class>
+
+
+
+        </classes>
+    </test>
+</suite>
